@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Thunders - Storm Information & Prevention</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-cloud-bolt"></i> The Thunders
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#info">Information</a></li>
+                <li><a href="#prevention">Prevention</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="hero-section">
+        <div class="hero-content">
+            <h1>Storm Awareness & Preparedness</h1>
+            <p>At <strong>The Thunders</strong>, we dedicate ourselves to raising awareness about natural disasters, specifically focusing on education, prevention, and safe practices during severe storms and extreme weather events.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images.jpg" alt="Lightning storm over the landscape">
+        </div>
+    </section>
+
+    <section id="info" class="info-section">
+        <h2>What is a Storm?</h2>
+        <p>A storm is a disturbed state of the atmosphere characterized by the coexistence of two or more air masses of different temperatures. This instability leads to heavy rainfall, strong winds, lightning, thunder, and sometimes hail or tornadoes.</p>
+        
+        <h3>3 Types of Severe Storms</h3>
+        <div class="cards-container">
+            <div class="card">
+                <img src="tropicalstorm.jpg" alt="Tropical Storm">
+                <h4>Tropical Storms (e.g., Storm Cristina)</h4>
+                <p>Organized systems of strong thunderstorms with a defined surface circulation and sustained winds. They often cause massive inland flooding and severe coastal damage.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1461511669078-d46bf351cd6e?auto=format&fit=crop&w=400&q=80" alt="Supercell">
+                <h4>Thunderstorms</h4>
+                <p>Highly organized, rotating severe storms. They are the most destructive local storms, capable of producing giant hail, torrential downpours, and violent tornadoes.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541675154750-0444c7d51e8e?auto=format&fit=crop&w=400&q=80" alt="Winter Storm">
+                <h4>Winter Storms</h4>
+                <p>Weather systems where low temperatures lead to frozen precipitation like heavy snow, sleet, or freezing rain, often paralyzing entire communities and infrastructure.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prevention" class="prev-section">
+        <h2>Step-by-Step Prevention Guide</h2>
+        <p class="subtitle">Knowing what to do saves lives. Follow these guidelines for your daily environments:</p>
+
+        <div class="guides-grid">
+            <div class="guide-box">
+                <h3><i class="fa-solid fa-house"></i> At Home</h3>
+                <ol>
+                    <li><strong>Monitor updates:</strong> Tune in to local weather reports and keep a battery-powered radio nearby.</li>
+                    <li><strong>Secure objects:</strong> Bring inside or tie down loose outdoor items like patio chairs, plants, or trash bins.</li>
+                    <li><strong>Protect electronics:</strong> Unplug sensitive appliances to avoid damage caused by power surges and lightning.</li>
+                    <li><strong>Take shelter:</strong> Stay away from windows and remain in an interior room on the lowest floor of the house.</li>
+                </ol>
+            </div>
+
+            <div class="guide-box">
+                <h3><i class="fa-solid fa-school"></i> At School or Work</h3>
+                <ol>
+                    <li><strong>Locate shelters:</strong> Identify the designated safe assembly areas inside your building.</li>
+                    <li><strong>Follow instructions:</strong> Listen carefully to emergency wardens, teachers, or administrators.</li>
+                    <li><strong>Stay inside:</strong> Do not attempt to leave for the parking lot or go outside once the storm has started.</li>
+                    <li><strong>Remain calm:</strong> Avoid panic, which slows down evacuation. Move in an orderly and quiet manner.</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact & Community</h2>
+        <div class="contact-container">
+            
+            <div class="contact-info">
+                <h3>Get in Touch!</h3>
+                <p><i class="fa-solid fa-envelope"></i> info@thethunders.org</p>
+                <p><i class="fa-solid fa-phone"></i> +502 2345-6789</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <img src="hurricane.jpg" alt="Nature environment" class="contact-img">
+            </div>
+
+            <div class="review-form">
+                <h3>Leave a Review</h3>
+                <form id="feedbackForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Your name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" placeholder="yourname@email.com" required>
+
+                    <label for="review">What do you think about our website?</label>
+                    <textarea id="review" rows="5" placeholder="Share your thoughts and suggestions with us..." required></textarea>
+
+                    <button type="submit">Submit Review</button>
+                </form>
+                <div id="formMessage" class="hidden"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Thunders. Informing to protect lives and nature.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
